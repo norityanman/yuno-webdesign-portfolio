@@ -19,6 +19,7 @@
 
   @include mq(pc) {
     padding-top: 84px; // ヘッダー高さ分
+    padding-bottom: 96px; // 下部の SCROLL 表示（.hero__scroll）とボタン類が重ならない余白
     min-height: 88vh;
     display: flex;
     align-items: center;
